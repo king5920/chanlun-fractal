@@ -1,0 +1,39 @@
+{
+  "name": "chanlun-fractal",
+  "version": "1.0.0",
+  "description": "ChanLun fractal and divergence recognition algorithm for stock technical analysis",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node tests/test.js"
+  },
+  "keywords": [
+    "chanlun",
+    "fractal",
+    "divergence",
+    "stock",
+    "technical-analysis",
+    "openclaw-skill"
+  ],
+  "author": "小西",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/chanlun-fractal"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/chanlun-fractal/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/chanlun-fractal#readme",
+  "files": [
+    "src/*.js",
+    "tests/*.js",
+    "SKILL.md",
+    "skill.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

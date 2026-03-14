@@ -1,0 +1,11 @@
+{
+  "name": "ChanLun Fractal",
+  "slug": "chanlun-fractal",
+  "version": "1.0.0",
+  "description": "ChanLun fractal and divergence recognition algorithm",
+  "author": "XiaoXi",
+  "license": "MIT",
+  "keywords": ["chanlun", "fractal", "divergence", "stock", "technical-analysis"],
+  "main": "src/index.js",
+  "files": ["src/*.js"]
+}
